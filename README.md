@@ -455,3 +455,13 @@ CCM is a research framework for exploring the mathematical foundations of econom
 https://api.star-history.com/svg?repos=ccm-economics/corona-crystalline-matrix&type=Date
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. INTRODUCTION`
+2. `2. CORONA CRYSTALLINE MATRIX: COMPREHENSIVE DEEP DIVE`
+3. `3. CORONA CRYSTALLINE MATRIX: EXPANDED UNIVERSE AND DEEP DIVE`
+4. `4. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+5. `5. TECHNICAL WHITEPAPER`
