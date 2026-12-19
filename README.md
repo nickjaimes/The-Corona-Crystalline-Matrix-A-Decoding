@@ -1,3 +1,16 @@
+## 🏠 NOW IN THE QUENNE FLEET — № 133
+
+This work now has a web door anyone can open — free, no sign-up, in English and Japanese:
+
+**▶ Open the web edition: https://nickjaimes.github.io/SG-IPAD-FLEET/corona-crystalline-matrix/**
+
+Part of the Corona family, № 133–141, released December 19, 2026.
+A theoretical design study / research proposal — read it as it stands.
+🎬 Watch the film: https://youtu.be/DWe63ozTbak
+
+— Nick Santiago, Founder, QUENNE Initiative
+
+---
 # The-Corona-Crystalline-Matrix-A-Decoding
 
 Corona Crystalline Matrix (CCM)
